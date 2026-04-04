@@ -1,4 +1,4 @@
-<h1 align="center">Ridhi Mhatre — Aspiring Web Developer & IT Graduate</h1>
+<h1 align="center">Riddhi Mhatre — Aspiring Web Developer & IT Graduate</h1>
 <h3 align="center">Building Practical Web Applications | Focused on Learning & Growth</h3>
 
 <img width="450" align="right" alt="coding" src="https://bitbinders.in/wp-content/uploads/2021/04/websitedesigninggif.gif" />
