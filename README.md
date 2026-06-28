@@ -9,10 +9,10 @@ I am a graduate BSc IT student passionate about web development and building rea
 </p>
 
 <ul>
-  <li>🔹 Frontend Development (HTML, CSS, JavaScript, Bootstrap)</li>
-  <li>🔹 Backend Basics (Flask, OpenCV Integration)</li>
-  <li>🔹 Database Handling (SQL)</li>
-  <li>🔹 Problem Solving & Continuous Learning</li>
+  <li> Frontend Development (HTML, CSS, JavaScript, Bootstrap)</li>
+  <li> Backend Basics (Flask, OpenCV Integration)</li>
+  <li> Database Handling (SQL)</li>
+  <li> Problem Solving & Continuous Learning</li>
 </ul>
 
 ---
