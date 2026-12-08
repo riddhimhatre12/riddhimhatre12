@@ -69,11 +69,14 @@ Data Analyst | SQL Developer | Manual Tester | QA Engineer
 
 ---
 
-## ✍️ Quote  
-<p><i>"What you’re not changing, you’re choosing."</i></p>
+## 🌱 Learning & Growing 
+<p>
+Believe in learning by doing, improving every day, and building practical solutions.
+</p>
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=ridhi-mhatre&icon=0&color=0)](https://visitcount.itsvg.in)
+## ✍️ Quote  
+<p><i>"What you’re not changing, you’re choosing."</i></p>
 
 <!-- Customized README for Ridhi -->
