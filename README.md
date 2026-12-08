@@ -1,5 +1,5 @@
-<h1 align="center">Riddhi Mhatre — Aspiring Data Analyst | Manual Testing | SQL | MSc IT Student</h1>
-<h3 align="center">Building Practical Web Applications | Focused on Learning & Growth</h3>
+<h1 align="center">Riddhi Mhatre</h1>
+<h3 align="center">Aspiring Data Analyst | Manual Testing | SQL | MSc IT Student</h3>
 
 <img width="450" align="right" alt="coding" src="https://bitbinders.in/wp-content/uploads/2021/04/websitedesigninggif.gif" />
 
@@ -19,17 +19,13 @@ I am an IT postgraduate student interested in Data Analytics, SQL, and Software 
 ---
 
 <h2>🚀 Current Focus</h2>
-Improving SQL query-writing skills
-
-Practising data analysis using real-world datasets
-
-Learning practical manual testing techniques
-
-Creating test cases and documenting defects
-
-Building projects to strengthen my technical knowledge
-
----
+<ul>
+<li>Improving SQL query-writing skills</li>
+<li>Practising data analysis using real-world datasets</li>
+<li>Learning practical manual testing techniques</li>
+<li>Creating test cases and documenting defects</li>
+<li>Building projects to strengthen my technical knowledge</li>
+</ul>
 
 <h2>🌐 Professional Links</h2>
 <p align="left">
@@ -68,7 +64,7 @@ Building projects to strengthen my technical knowledge
 
 ## 🎯 Career Goal  
 <p>
-To secure a web development role where I can apply my skills, gain real-world experience, and grow into a strong developer.
+Data Analyst | SQL Developer | Manual Tester | QA Engineer
 </p>
 
 ---
