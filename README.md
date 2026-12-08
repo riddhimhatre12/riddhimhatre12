@@ -1,27 +1,33 @@
-<h1 align="center">Riddhi Mhatre — Aspiring Web Developer & IT Graduate</h1>
+<h1 align="center">Riddhi Mhatre — Aspiring Data Analyst | Manual Testing | SQL | MSc IT Student</h1>
 <h3 align="center">Building Practical Web Applications | Focused on Learning & Growth</h3>
 
 <img width="450" align="right" alt="coding" src="https://bitbinders.in/wp-content/uploads/2021/04/websitedesigninggif.gif" />
 
 <h2>👤 Professional Summary</h2>
 <p>
-I am a graduate BSc IT student passionate about web development and building real-world applications. I focus on creating user-friendly, practical solutions while continuously improving my technical skills.
+I am an IT postgraduate student interested in Data Analytics, SQL, and Software Quality Assurance. I enjoy exploring data, understanding software functionality, identifying issues, and continuously developing my technical skills.
 </p>
 
 <ul>
-  <li> Frontend Development (HTML, CSS, JavaScript, Bootstrap)</li>
-  <li> Backend Basics (Flask, OpenCV Integration)</li>
-  <li> Database Handling (SQL)</li>
-  <li> Problem Solving & Continuous Learning</li>
+  <li>Database: SQL, Database Management</li>
+  <li>Data Analytics: Data Analysis Fundamentals, Data Interpretation</li>
+  <li>Software Testing: Manual Testing, SDLC, STLC, Test Case Design, Functional Testing, Regression Testing</li>
+  <li>Programming: Java</li>
+  <li>Other Interests: Web Development, AI Tools</li>
 </ul>
 
 ---
 
 <h2>🚀 Current Focus</h2>
-<h3>🔭 Working on: Automated Meta-Reading Using Camera Integration</h3>
-<p>
-A web application that captures images using a camera, extracts readings using OpenCV, and maintains history with billing functionality.
-</p>
+Improving SQL query-writing skills
+
+Practising data analysis using real-world datasets
+
+Learning practical manual testing techniques
+
+Creating test cases and documenting defects
+
+Building projects to strengthen my technical knowledge
 
 ---
 
